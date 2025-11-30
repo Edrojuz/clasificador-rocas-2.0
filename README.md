@@ -40,19 +40,21 @@ project/
 ├── gestor_rocas.py # Gestión de la lista de rocas y persistencia
 ├── rocas.json # Archivo de almacenamiento de las muestras (se crea automáticamente)
 └── README.md # Este archivo
-
+```
 
 ---
 
 ## Instrucciones de uso
 
-1. Abrir una terminal o VS Code.  
-2. Ejecutar el programa:
+- Abrir una terminal o VS Code.  
+- Ejecutar el programa:
 
-```bash
+```
 python main.py
 
+```
 
+---
 
 ## Seguir el menú:
 
@@ -64,6 +66,7 @@ python main.py
 
 4. Salir: Termina el programa y guarda automáticamente todas las muestras.
 
+```
 === Clasificador de Muestras de Roca ===
 1. Agregar muestra
 2. Listar muestras
@@ -102,6 +105,7 @@ Textura: Afanítica
 Tamaño de grano: Grueso
 Clasificación: Ígnea - Textura Afanítica
 ------------------------------
+```
 
 ## Autor
-   Eduardo Rojas
+Eduardo Rojas
