@@ -32,6 +32,7 @@ El programa es interactivo y permite:
 
 ## Estructura de archivos
 
+```text
 project/
 │
 ├── main.py # Menú interactivo y flujo principal
@@ -51,15 +52,17 @@ project/
 ```bash
 python main.py
 
-Seguir el menú:
 
-Agregar muestra: Selecciona color, textura y tamaño de grano mediante números.
 
-Listar muestras: Ver todas las muestras clasificadas.
+## Seguir el menú:
 
-Modificar muestra: Elegir el número de la muestra y actualizar propiedades.
+1. Agregar muestra: Selecciona color, textura y tamaño de grano mediante números.
 
-Salir: Termina el programa y guarda automáticamente todas las muestras.
+2. Listar muestras: Ver todas las muestras clasificadas.
+
+3. Modificar muestra: Elegir el número de la muestra y actualizar propiedades.
+
+4. Salir: Termina el programa y guarda automáticamente todas las muestras.
 
 === Clasificador de Muestras de Roca ===
 1. Agregar muestra
@@ -100,5 +103,5 @@ Tamaño de grano: Grueso
 Clasificación: Ígnea - Textura Afanítica
 ------------------------------
 
-Autor
-Eduardo Rojas
+## Autor
+   Eduardo Rojas
